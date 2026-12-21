@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Repository Admin</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<aside id="sidebar"><div class="brand">📚 ResearchHub</div><nav id="nav"></nav></aside>
+<div id="overlay"></div>
+<div class="main">
+<header class="topbar"><button id="menuBtn" aria-label="Menu">☰</button>
+<input id="globalSearch" placeholder="Search users, papers, projects..."><div class="spacer"></div>
+<button class="icon" id="bell" title="Notifications">🔔<span class="dot" id="bellCount"></span></button>
+<div class="avatar" id="avatar" title="Admin Profile">AD</div></header>
+<main id="view"></main></div>
+<div id="modal" class="modal hidden"><div class="modal-box"><h3 id="modalTitle"></h3><div id="modalBody"></div><div class="actions"><button class="btn ghost" onclick="closeModal()">Close</button></div></div></div>
+<script src="app.js"></script></body></html>
